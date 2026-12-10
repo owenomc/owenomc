@@ -41,8 +41,8 @@
 ### 🏅 Beyond the code
 
 - Eagle Scout
-- Competitive runner — marathon PR 3:56, mile PR 4:39
-- Competitive gaming — 14,000 Trophies in Clash Royale, Town Hall Level 16 in Clash of Clans, Level 43 in Pokémon Go, Level 45 in Pokémon TCGP, Champ 2 in Rocket League, Diamond in Apex Legends, Gold in Valorant, Platinum in Overwatch
+- Competitive Runner — marathon PR 3:56, mile PR 4:39
+- Competitive Gaming — 14k Trophies in Clash Royale, Town Hall Level 16 in Clash of Clans, Champ 2 in Rocket League, Diamond in Apex Legends, Gold in Valorant
 - Favorite Story Games — Elden Ring, Cyberpunk 2077, Hogwarts Legacy, Terraria, Valheim, Palworld, Satisfactory, Subnautica, Hollow Knight: Silksong, Detroit: Become Human
 
 ---
