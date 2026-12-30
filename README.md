@@ -10,8 +10,8 @@
   <a href="https://owencrandall.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-owencrandall.vercel.app-black?style=flat-square" /></a>
   <a href="https://linkedin.com/in/owen-crandall"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/owencrandall"><img src="https://img.shields.io/badge/X-@owencrandall-000000?style=flat-square&logo=x&logoColor=white" /></a
-  ><a href="https://youtube.com/@owenomc"><img src="https://img.shields.io/badge/YouTube-@owenomc-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a
-  ><a href="https://beacons.ai/owenomc"><img src="https://img.shields.io/badge/Beacons-@owenomc-6C5CE7?style=flat-square&logo=linktree&logoColor=white" /></a>
+  <!-- ><a href="https://youtube.com/@owenomc"><img src="https://img.shields.io/badge/YouTube-@owenomc-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a
+  ><a href="https://beacons.ai/owenomc"><img src="https://img.shields.io/badge/Beacons-@owenomc-6C5CE7?style=flat-square&logo=linktree&logoColor=white" /></a> -->
 </p>
 
 ---
