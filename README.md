@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://owencrandall.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-owencrandall.vercel.app-black?style=flat-square" /></a>
   <a href="https://linkedin.com/in/owen-crandall"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/owencrandall"><img src="https://img.shields.io/badge/X-@owencrandall-000000?style=flat-square&logo=x&logoColor=white" /></a
-  <!-- ><a href="https://youtube.com/@owenomc"><img src="https://img.shields.io/badge/YouTube-@owenomc-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a
+  <a href="https://x.com/owencrandall"><img src="https://img.shields.io/badge/X-@owencrandall-000000?style=flat-square&logo=x&logoColor=white" /></a>
+  <!-- <a href="https://youtube.com/@owenomc"><img src="https://img.shields.io/badge/YouTube-@owenomc-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a
   ><a href="https://beacons.ai/owenomc"><img src="https://img.shields.io/badge/Beacons-@owenomc-6C5CE7?style=flat-square&logo=linktree&logoColor=white" /></a> -->
 </p>
 
@@ -41,7 +41,7 @@
 ### 🏅 Beyond the code
 
 - Eagle Scout
-- Competitive Runner — marathon PR 3:56, mile PR 4:39
+- Competitive Runner — Marathon PR 3:56, Mile PR 4:39
 - Competitive Gaming — 14k Trophies in Clash Royale, Town Hall Level 16 in Clash of Clans, Champ 2 in Rocket League, Diamond in Apex Legends, Gold in Valorant
 - Favorite Story Games — Elden Ring, Cyberpunk 2077, Hogwarts Legacy, Terraria, Valheim, Palworld, Satisfactory, Subnautica, Hollow Knight: Silksong, Detroit: Become Human
 
